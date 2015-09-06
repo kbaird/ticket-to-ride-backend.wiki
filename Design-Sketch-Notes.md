@@ -30,7 +30,11 @@ belongs_to :completed_by, Player
 belongs_to :start_pt,     City
 belongs_to :end_pt,       City
 
-field :color, :string # validate inclusion in the list
+field :color,  :string # validate inclusion in the list
+field: length: :integer
+
+Logic to ensure Player's card counts are appropriately reduced and legal.
+
 ```
 
 ### Route
