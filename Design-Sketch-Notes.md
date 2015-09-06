@@ -1,12 +1,17 @@
 ## Models:
 
 ### Player
-
-Probably just some integer fields: earned_points, green_cards, red_cards, etc. Cards could be an association, but I doubt it's needed.
-
 ``` elixir
 has_many :routes # (via completed_by)
 has_many :tracks # (via_completed_by)
+
+field :earned_points, :integer
+field :black_cards,   :integer
+field :blue_cards,    :integer
+field :green_cards,   :integer
+field :red_cards,     :integer
+field :white_cards,   :integer
+field :wild_cards,    :integer
 ```
 
 ### City
@@ -16,7 +21,7 @@ has_many :tracks
 field :name, :string
 ```
 
-Various logic to connect it to other cities via Tracks.
+Various logic to connect it to other cities via Tracks - decide what belongs in City and what in Route (or Track).
 
 ### Track
 
