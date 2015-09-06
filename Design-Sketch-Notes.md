@@ -23,10 +23,10 @@ Various logic to connect it to other cities via Tracks.
 ``` elixir
 belongs_to :start_pt, City
 belongs_to :end_pt, City
+belongs_to :completed_by, Player
 
-field :completed_by, Player
+field :color, :string # validate inclusion in the list
 ```
-color (some sort of enumerated type, perhaps an association to a Color model, but probably overkill)
 
 ### Route
 
@@ -34,5 +34,5 @@ color (some sort of enumerated type, perhaps an association to a Color model, bu
 belongs_to :start_pt, City
 belongs_to :end_pt, City
 
-field completed_by, Player
+field :completed_by, Player
 ```
