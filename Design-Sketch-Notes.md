@@ -26,9 +26,9 @@ Various logic to connect it to other cities via Tracks - decide what belongs in 
 ### Track
 
 ``` elixir
-belongs_to :completed_by, Player
-belongs_to :start_pt,     City
-belongs_to :end_pt,       City
+belongs_to :completed_by,  Player
+belongs_to :starting_city, City
+belongs_to :ending_city,   City
 
 field :color,  :string # validate inclusion in the list
 field: length: :integer
@@ -40,9 +40,9 @@ Logic to ensure Player's card counts are appropriately reduced and legal.
 ### Route
 
 ``` elixir
-belongs_to :completed_by, Player
-belongs_to :start_pt,     City
-belongs_to :end_pt,       City
+belongs_to :completed_by,  Player
+belongs_to :starting_city, City
+belongs_to :ending_city,   City
 ```
 
 Duplication with Tracks suggests some re-thinking.
