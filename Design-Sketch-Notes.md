@@ -21,9 +21,9 @@ Various logic to connect it to other cities via Tracks.
 ### Track
 
 ``` elixir
-belongs_to :start_pt, City
-belongs_to :end_pt, City
 belongs_to :completed_by, Player
+belongs_to :start_pt,     City
+belongs_to :end_pt,       City
 
 field :color, :string # validate inclusion in the list
 ```
@@ -31,8 +31,9 @@ field :color, :string # validate inclusion in the list
 ### Route
 
 ``` elixir
-belongs_to :start_pt, City
-belongs_to :end_pt, City
-
-field :completed_by, Player
+belongs_to :completed_by, Player
+belongs_to :start_pt,     City
+belongs_to :end_pt,       City
 ```
+
+Duplication with Tracks suggests some re-thinking.
