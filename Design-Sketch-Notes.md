@@ -31,7 +31,7 @@ belongs_to :origin,        City
 belongs_to :destination,   City
 
 field :color,  :string # validate inclusion in the list
-field: length: :integer
+field :length, :integer
 
 Logic to ensure Player's card counts are appropriately reduced and legal.
 
